@@ -1,6 +1,6 @@
 {
   "name": "@fw-components/react",
-  "version": "2.7.3-react-switch.1",
+  "version": "2.7.3",
   "description": "Fundwave's React UI component library",
   "type": "module",
   "main": "dist/index.js",
