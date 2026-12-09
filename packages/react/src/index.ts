@@ -38,6 +38,9 @@ export { default as Skeleton } from "./components/Skeleton";
 
 export { default as Spinner } from "./components/Spinner";
 
+export { default as Switch } from "./components/Switch";
+export type { SwitchProps } from "./components/Switch";
+
 export { Tooltip, TooltipTrigger, TooltipContent, TooltipProvider, TooltipIconButton } from "./components/ToolTip";
 export type { TooltipContentProps, TooltipIconButtonProps } from "./components/ToolTip";
 
