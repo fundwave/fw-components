@@ -57,7 +57,7 @@ const FilterTagButton: React.FC<FilterTagButtonProps> = ({ title, icon, wrapTitl
           className="fwr:w-fit fwr:h-fit fwr:py-1 fwr:px-2 fwr:rounded-full"
         />
       </DropdownMenuTrigger>
-      <DropdownMenuContent asChild container={container ?? document.body} side="bottom" align="start">
+      <DropdownMenuContent asChild container={container} side="bottom" align="start">
         <div>{children}</div>
       </DropdownMenuContent>
     </DropdownMenu>
