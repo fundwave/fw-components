@@ -23,13 +23,7 @@ export interface FilterTagButtonProps {
 
 const FilterTagButton: React.FC<FilterTagButtonProps> = ({ title, icon, wrapTitle, hasValues, isActive, onClick, onRemove, toggleMenu, container, children }) => (
   <span className="fwr:group fwr:relative fwr:inline-flex">
-    <DropdownMenu
-      open={isActive}
-      onOpenChange={(open) => {
-        if (!open) toggleMenu();
-      }}
-      modal={false}
-    >
+    <DropdownMenu open={isActive} onOpenChange={(open) => (open ? onClick() : toggleMenu())} modal={false}>
       <DropdownMenuTrigger asChild>
         <Button
           size="sm"
@@ -39,7 +33,6 @@ const FilterTagButton: React.FC<FilterTagButtonProps> = ({ title, icon, wrapTitl
             </div>
           }
           icon={icon}
-          onClick={onClick}
           variant={hasValues ? "outlined" : "plain"}
           theme={hasValues ? "primary" : "secondary"}
           className={cn("fwr:w-fit fwr:h-fit fwr:py-1 fwr:px-2 fwr:rounded-full", onRemove && "fwr:group-hover:pr-6 fwr:group-focus-within:pr-6")}
