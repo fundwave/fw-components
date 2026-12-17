@@ -1,5 +1,5 @@
 import { CircleX } from "lucide-react";
-import React, { useState } from "react";
+import React from "react";
 
 import Button from "./Button";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuTrigger } from "./DropdownMenu";
@@ -21,15 +21,8 @@ export interface FilterTagButtonProps {
   children?: React.ReactNode;
 }
 
-const FilterTagButton: React.FC<FilterTagButtonProps> = ({ title, icon, wrapTitle, hasValues, isActive, onClick, onRemove, toggleMenu, container, children }) => {
-  const [isHover, setIsHover] = useState(false);
-
-  const handleOnRemove = (e: React.MouseEvent) => {
-    e.stopPropagation();
-    onRemove?.();
-  };
-
-  return (
+const FilterTagButton: React.FC<FilterTagButtonProps> = ({ title, icon, wrapTitle, hasValues, isActive, onClick, onRemove, toggleMenu, container, children }) => (
+  <span className="fwr:group fwr:relative fwr:inline-flex">
     <DropdownMenu
       open={isActive}
       onOpenChange={(open) => {
@@ -41,27 +34,36 @@ const FilterTagButton: React.FC<FilterTagButtonProps> = ({ title, icon, wrapTitl
         <Button
           size="sm"
           title={
-            <div className="fwr:flex fwr:items-center fwr:gap-1">
-              <div className={cn(wrapTitle ? "fwr:w-[250px] fwr:truncate" : "fwr:w-max")} title={title}>
-                {title}
-              </div>
-              {onRemove && isHover && <CircleX size={12} className="fwr:shrink-0" onClick={handleOnRemove} />}
+            <div className={cn(wrapTitle ? "fwr:w-[250px] fwr:truncate" : "fwr:w-max")} title={title}>
+              {title}
             </div>
           }
           icon={icon}
           onClick={onClick}
-          onMouseEnter={() => setIsHover(true)}
-          onMouseLeave={() => setIsHover(false)}
           variant={hasValues ? "outlined" : "plain"}
           theme={hasValues ? "primary" : "secondary"}
-          className="fwr:w-fit fwr:h-fit fwr:py-1 fwr:px-2 fwr:rounded-full"
+          className={cn("fwr:w-fit fwr:h-fit fwr:py-1 fwr:px-2 fwr:rounded-full", onRemove && "fwr:group-hover:pr-6 fwr:group-focus-within:pr-6")}
         />
       </DropdownMenuTrigger>
       <DropdownMenuContent asChild container={container} side="bottom" align="start">
         <div>{children}</div>
       </DropdownMenuContent>
     </DropdownMenu>
-  );
-};
+    {onRemove && (
+      <button
+        type="button"
+        aria-label={`Remove ${title} filter`}
+        title={`Remove ${title} filter`}
+        onClick={onRemove}
+        className={cn(
+          "fwr:invisible fwr:absolute fwr:right-2 fwr:top-1/2 fwr:-translate-y-1/2 fwr:rounded-full fwr:hover:cursor-pointer fwr:focus:outline-none fwr:focus-visible:ring-2 fwr:focus-visible:ring-primary fwr:group-hover:visible fwr:group-focus-within:visible",
+          hasValues ? "fwr:text-primary" : "fwr:text-secondary"
+        )}
+      >
+        <CircleX size={12} />
+      </button>
+    )}
+  </span>
+);
 
 export default FilterTagButton;
