@@ -1,3 +1,3 @@
-export { DataGrid } from "./components/DataGrid";
+export { DataGrid } from "./components/DataGrid.js";
 
-export * from "./types";
+export * from "./types/index.js";

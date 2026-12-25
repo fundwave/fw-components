@@ -1,5 +1,5 @@
 import React from "react";
-import { cn } from "../../utils/styling";
+import { cn } from "../../utils/styling.js";
 
 export interface CheckboxProps {
   checked: boolean;

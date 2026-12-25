@@ -1,6 +1,6 @@
 import { Archive, Code, Database, File as FileIcon, FileText, Film, Image, Music } from "lucide-react";
 
-import type { IconComponent } from "../types";
+import type { IconComponent } from "../types/index.js";
 
 export const formatFileSize = (bytes: number | undefined): string => {
   if (bytes === undefined) return "";

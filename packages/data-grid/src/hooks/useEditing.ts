@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import type { EditingState } from "../types";
+import type { EditingState } from "../types/index.js";
 
 interface UseEditingOptions {
   onCellEdit?: (rowId: string, columnId: string, value: unknown, previousValue: unknown) => void | Promise<void>;

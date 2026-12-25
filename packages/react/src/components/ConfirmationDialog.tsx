@@ -1,6 +1,6 @@
 import React from "react";
 
-import { ConfirmationType, useConfirmation } from "../providers/ConfirmationProvider";
+import { ConfirmationType, useConfirmation } from "../providers/ConfirmationProvider.js";
 
 const ConfirmationDialog: React.FC = () => {
   const { isOpen, title, message, label, type, icon: Icon, onConfirm, onCancel } = useConfirmation();

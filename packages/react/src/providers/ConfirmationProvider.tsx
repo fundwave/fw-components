@@ -1,7 +1,7 @@
 import { Info, Trash } from "lucide-react";
 import React, { createContext, ReactNode, useContext, useRef, useState } from "react";
 
-import type { IconComponent } from "../types";
+import type { IconComponent } from "../types/index.js";
 
 export enum ConfirmationType {
   INFO = "info",

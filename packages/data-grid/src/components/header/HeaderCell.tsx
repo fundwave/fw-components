@@ -1,10 +1,10 @@
 import type { Header } from "@tanstack/react-table";
 import { flexRender } from "@tanstack/react-table";
 import React, { useState } from "react";
-import type { DataGridFeatures } from "../../types";
-import { cn, getAlignmentClasses, getColumnPinningStyles } from "../../utils/styling";
-import { ExpandToggle } from "../commons/ExpandToggle";
-import { SortIndicator } from "../commons/SortIndicator";
+import type { DataGridFeatures } from "../../types/index.js";
+import { cn, getAlignmentClasses, getColumnPinningStyles } from "../../utils/styling.js";
+import { ExpandToggle } from "../commons/ExpandToggle.js";
+import { SortIndicator } from "../commons/SortIndicator.js";
 
 export interface HeaderCellProps<TData> {
   header: Header<TData, unknown>;

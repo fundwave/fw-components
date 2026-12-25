@@ -1,11 +1,11 @@
 import type { LucideIcon } from "lucide-react";
 import React, { ReactNode, useEffect, useRef, useState } from "react";
 
-import Spinner from "./Spinner";
+import Spinner from "./Spinner.js";
 
-import { GroupLoadingEmitter } from "../providers/GroupLoadingEmitter";
-import type { IconComponent } from "../types";
-import { cn } from "../utils/tailwind";
+import { GroupLoadingEmitter } from "../providers/GroupLoadingEmitter.js";
+import type { IconComponent } from "../types/index.js";
+import { cn } from "../utils/tailwind.js";
 
 const groupLoadingEmitter = new GroupLoadingEmitter();
 
