@@ -1,4 +1,4 @@
-import { DateFormat, type FormatOptions, type ValueFormatType } from "../types";
+import { DateFormat, type FormatOptions, type ValueFormatType } from "../types/index.js";
 
 const currencySymbolCache: Record<string, string> = {};
 

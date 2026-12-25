@@ -1,11 +1,11 @@
 import * as TooltipPrimitive from "@radix-ui/react-tooltip";
 import * as React from "react";
 
-import Button from "./Button";
+import Button from "./Button.js";
 
-import { ModalManager } from "../providers/ModalManager";
-import type { IconComponent } from "../types";
-import { cn } from "../utils/tailwind";
+import { ModalManager } from "../providers/ModalManager.js";
+import type { IconComponent } from "../types/index.js";
+import { cn } from "../utils/tailwind.js";
 
 const TooltipProviderPresenceContext = React.createContext(false);
 

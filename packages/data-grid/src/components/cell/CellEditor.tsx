@@ -1,7 +1,7 @@
 import { ChevronDown } from "lucide-react";
 import React from "react";
-import type { SelectOption } from "../../types";
-import { cn } from "../../utils/styling";
+import type { SelectOption } from "../../types/index.js";
+import { cn } from "../../utils/styling.js";
 
 /**
  * Normalizes a value to the `YYYY-MM-DD` an `<input type="date">` expects.

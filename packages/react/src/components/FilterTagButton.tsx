@@ -1,12 +1,12 @@
 import { CircleX } from "lucide-react";
 import React from "react";
 
-import Button from "./Button";
-import { DropdownMenu, DropdownMenuContent, DropdownMenuTrigger } from "./DropdownMenu";
+import Button from "./Button.js";
+import { DropdownMenu, DropdownMenuContent, DropdownMenuTrigger } from "./DropdownMenu.js";
 
-import { cn } from "../utils/tailwind";
+import { cn } from "../utils/tailwind.js";
 
-import type { IconComponent } from "../types";
+import type { IconComponent } from "../types/index.js";
 
 export interface FilterTagButtonProps {
   title: string;

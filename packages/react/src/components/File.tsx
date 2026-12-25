@@ -1,11 +1,11 @@
 import * as React from "react";
 import { AlertCircle, Upload, X } from "lucide-react";
 
-import Button from "./Button";
-import Spinner from "./Spinner";
+import Button from "./Button.js";
+import Spinner from "./Spinner.js";
 
-import { downloadBlob, fileMatchesAccept, formatFileSize, getFileIcon } from "../utils/file";
-import { cn } from "../utils/tailwind";
+import { downloadBlob, fileMatchesAccept, formatFileSize, getFileIcon } from "../utils/file.js";
+import { cn } from "../utils/tailwind.js";
 
 export interface FileItemData {
   name: string;

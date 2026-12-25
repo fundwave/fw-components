@@ -12,17 +12,17 @@ import {
 import { useVirtualizer } from "@tanstack/react-virtual";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
-import { useDataGridState } from "../hooks/useDataGridState";
-import { useEditing } from "../hooks/useEditing";
-import type { DataGridProps, RowSelectionConfig } from "../types";
-import { buildSearchIndex, treeAwareGlobalFilterFn } from "../utils/filtering";
-import { cn } from "../utils/styling";
-import { Checkbox } from "./commons/Checkbox";
-import { HeaderCell } from "./header/HeaderCell";
-import { DataRow } from "./row/DataRow";
-import { GridEmptyState } from "./states/GridEmptyState";
-import { GridErrorState } from "./states/GridErrorState";
-import { GridSkeleton } from "./states/GridSkeleton";
+import { useDataGridState } from "../hooks/useDataGridState.js";
+import { useEditing } from "../hooks/useEditing.js";
+import type { DataGridProps, RowSelectionConfig } from "../types/index.js";
+import { buildSearchIndex, treeAwareGlobalFilterFn } from "../utils/filtering.js";
+import { cn } from "../utils/styling.js";
+import { Checkbox } from "./commons/Checkbox.js";
+import { HeaderCell } from "./header/HeaderCell.js";
+import { DataRow } from "./row/DataRow.js";
+import { GridEmptyState } from "./states/GridEmptyState.js";
+import { GridErrorState } from "./states/GridErrorState.js";
+import { GridSkeleton } from "./states/GridSkeleton.js";
 
 export const DataGrid = <TData extends object>({
   columns: userColumns = [],

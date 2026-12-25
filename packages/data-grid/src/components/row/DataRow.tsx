@@ -1,11 +1,11 @@
 import type { Row } from "@tanstack/react-table";
 import { flexRender } from "@tanstack/react-table";
 import React, { type ReactNode } from "react";
-import type { DataGridFeatures, EditingHandlers } from "../../types";
-import { formatAndTrimValue, formatValue } from "../../utils/formatting";
-import { cn, getAlignmentClasses, getColumnPinningStyles, getNestedRowPadding } from "../../utils/styling";
-import { EditableCell } from "../cell/EditableCell";
-import { ExpandToggle } from "../commons/ExpandToggle";
+import type { DataGridFeatures, EditingHandlers } from "../../types/index.js";
+import { formatAndTrimValue, formatValue } from "../../utils/formatting.js";
+import { cn, getAlignmentClasses, getColumnPinningStyles, getNestedRowPadding } from "../../utils/styling.js";
+import { EditableCell } from "../cell/EditableCell.js";
+import { ExpandToggle } from "../commons/ExpandToggle.js";
 
 export interface DataRowProps<TData> {
   row: Row<TData>;
@@ -200,6 +200,6 @@ export const DataRow = <TData,>({
 // Named the same as the imported component to extract its generic props type.
 type EditableCell<TData> = {
   props: {
-    customEditCell?: (props: import("../../types").EditCellRenderProps<TData>) => ReactNode;
+    customEditCell?: (props: import("../../types/index.js").EditCellRenderProps<TData>) => ReactNode;
   };
 };

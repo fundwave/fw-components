@@ -1,9 +1,9 @@
 import * as LucideIcons from "lucide-react";
 import * as React from "react";
 
-import { formatComma, undoFormatting } from "../utils/formatting";
-import type { IconComponent } from "../types";
-import { cn } from "../utils/tailwind";
+import { formatComma, undoFormatting } from "../utils/formatting.js";
+import type { IconComponent } from "../types/index.js";
+import { cn } from "../utils/tailwind.js";
 
 // Custom ref types with validate methods
 export interface InputRef extends HTMLInputElement {

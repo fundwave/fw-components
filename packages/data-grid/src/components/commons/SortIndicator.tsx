@@ -1,6 +1,6 @@
 import { ArrowDown, ArrowUp } from "lucide-react";
 import React from "react";
-import { cn } from "../../utils/styling";
+import { cn } from "../../utils/styling.js";
 
 export interface SortIndicatorProps {
   isSorted: "asc" | "desc" | false;

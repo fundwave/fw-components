@@ -6,8 +6,8 @@ import type {
   SortingState,
   TableState,
 } from "@tanstack/react-table";
-import type { TableStateHandlers } from "../types";
-import { useControlledState } from "./useControlledState";
+import type { TableStateHandlers } from "../types/index.js";
+import { useControlledState } from "./useControlledState.js";
 
 interface UseDataGridStateProps {
   state?: Partial<TableState>;

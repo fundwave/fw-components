@@ -1,6 +1,6 @@
 import type { ColumnDef } from "@tanstack/react-table";
 import React from "react";
-import { cn, getAlignmentClasses } from "../../utils/styling";
+import { cn, getAlignmentClasses } from "../../utils/styling.js";
 
 export interface GridSkeletonProps {
   columns: ColumnDef<unknown, unknown>[];

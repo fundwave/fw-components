@@ -2,11 +2,11 @@ import { Check, ChevronDown, Plus, X } from "lucide-react";
 import React, { forwardRef, useCallback, useEffect, useId, useImperativeHandle, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 
-import Spinner from "./Spinner";
+import Spinner from "./Spinner.js";
 
-import { cn } from "../utils/tailwind";
+import { cn } from "../utils/tailwind.js";
 
-import type { IconComponent } from "../types";
+import type { IconComponent } from "../types/index.js";
 
 export interface Option {
   value: string;

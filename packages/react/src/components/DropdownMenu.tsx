@@ -2,7 +2,7 @@ import * as DropdownMenuPrimitive from "@radix-ui/react-dropdown-menu";
 import * as React from "react";
 import { Check, ChevronRight, Circle } from "lucide-react";
 
-import { cn } from "../utils/tailwind";
+import { cn } from "../utils/tailwind.js";
 
 const DropdownMenu = DropdownMenuPrimitive.Root;
 

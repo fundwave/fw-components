@@ -1,8 +1,8 @@
 import type { Row } from "@tanstack/react-table";
 import { Pencil } from "lucide-react";
 import React from "react";
-import type { CellEditType, EditCellRenderProps, EditingHandlers, SelectOption } from "../../types";
-import { CellEditor } from "./CellEditor";
+import type { CellEditType, EditCellRenderProps, EditingHandlers, SelectOption } from "../../types/index.js";
+import { CellEditor } from "./CellEditor.js";
 
 export interface EditableCellProps<TData = unknown> {
   isEditing: boolean;
